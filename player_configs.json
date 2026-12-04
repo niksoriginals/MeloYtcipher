@@ -420,6 +420,8 @@
     "e7620c75": { "sig": "JA(25,6563,INPUT)", "nClass": "Mm", "sts": 20786, "aliases": ["fcdaf950"] },
     "7c6eea4a": { "sig": "Kl(32,7392,INPUT)", "nClass": "nn", "sts": 20787, "aliases": ["9fbcb480","dd41e5de","21c1f4b5"] },
     "05692067": { "sig": "Ea(9,1545,INPUT)", "nClass": "Ca", "sts": 20788, "aliases": ["74513560"] },
+    "4478f82b": { "sig": "Ka(26,8738,INPUT)", "nClass": "Ja", "sts": 20789, "aliases": ["2b0a67ed"] },
+    "30dcd653": { "sig": "dEa(4,5666,INPUT)", "nClass": "li", "sts": 20790, "aliases": ["d681e4d8"] },
     "81440408": { "sig": "dEa(4,5666,INPUT)", "nClass": "mi", "sts": 20790, "aliases": ["db42851b"] }
   }
 }
