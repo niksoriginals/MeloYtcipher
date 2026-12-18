@@ -434,8 +434,9 @@
     "fa0822aa": { "sig": "yb(9,4898,INPUT)", "nClass": "wb", "sts": 20800, "aliases": ["40d9f448"] },
     "1ba5f3ca": { "sig": "Al(1,4046,INPUT)", "nClass": "$d", "sts": 20801, "aliases": ["c6798a6f","35639e8a"] },
     "32ecd6ef": { "sig": "Eu(2,1942,INPUT)", "nClass": "qL", "sts": 20802, "aliases": ["ae204376"] },
-    "bf5d5f5b": { "sig": "Zk(2,1942,INPUT)", "nClass": "ur", "sts": 20802, "aliases": ["aabf66bb","adc1f0ef"] },
+    "bf5d5f5b": { "sig": "Zk(2,1942,INPUT)", "nClass": "ur", "sts": 20802, "aliases": ["aabf66bb","adc1f0ef","e03ac44d"] },
     "20880b4f": { "sig": "bc(10,6440,INPUT)", "nClass": "ow", "sts": 20804, "aliases": ["67fe11e9","66d10d13"] },
-    "60e8e7c3": { "sig": "Af(26,6456,INPUT)", "nClass": "Sp", "sts": 20804, "aliases": ["6aea12a5","5149525c","0870b2fa"] }
+    "60e8e7c3": { "sig": "Af(26,6456,INPUT)", "nClass": "Sp", "sts": 20804, "aliases": ["6aea12a5","5149525c","0870b2fa"] },
+    "fbbee790": { "sig": "jj(19,4183,INPUT)", "nClass": "Id", "sts": 20805, "aliases": ["03e5cd56"] }
   }
 }
