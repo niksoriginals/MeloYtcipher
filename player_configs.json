@@ -436,6 +436,6 @@
     "32ecd6ef": { "sig": "Eu(2,1942,INPUT)", "nClass": "qL", "sts": 20802, "aliases": ["ae204376"] },
     "bf5d5f5b": { "sig": "Zk(2,1942,INPUT)", "nClass": "ur", "sts": 20802, "aliases": ["aabf66bb","adc1f0ef"] },
     "20880b4f": { "sig": "bc(10,6440,INPUT)", "nClass": "ow", "sts": 20804, "aliases": ["67fe11e9","66d10d13"] },
-    "60e8e7c3": { "sig": "Af(26,6456,INPUT)", "nClass": "Sp", "sts": 20804, "aliases": ["6aea12a5"] }
+    "60e8e7c3": { "sig": "Af(26,6456,INPUT)", "nClass": "Sp", "sts": 20804, "aliases": ["6aea12a5","5149525c","0870b2fa"] }
   }
 }
